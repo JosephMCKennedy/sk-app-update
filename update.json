@@ -1,12 +1,11 @@
 {
-  "versionCode": 36,
-  "versionName": "12.9",
+  "versionCode": 37,
+  "versionName": "13.0",
   "MinVersionName": "12.9",
   "apkUrl": "https://josephmckennedy.github.io/sk-app-update/app-release.apk",
   "changelog": [
-  "Bazı kullanıcılarda Reklam Engelleyici olmamasına rağmen, Reklam Engelleyici uyarısına yönelik çalışma yapıldı.",
-  "İçerik Açılmama sorununa yönelik çalışmalar yapıldı.",
-  "Kararlılık ve Optimizasyon çalışmaları yapıldı.",
+  "ÖNEMLİ GÜNCELLEME",
+  "Açılmayan diziler ile ilgili çalışmalar yapıldı.",
   "Geri bildirimi yapılan sorunlara yönelik çalışmalar yapıldı.",
   "Geri Bildirimleriniz Bizim İçin Önemlidir!",
   "Herhangi bir sorunu E-Posta ile bildirebilirsiniz! Reklam İzleyerek Bizlere Destek Olabilirsiniz. İYİ SEYİRLER!"
