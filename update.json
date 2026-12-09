@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "13.0",
+  "versionCode": 38,
+  "versionName": "13.1",
   "MinVersionName": "13.0",
   "apkUrl": "https://josephmckennedy.github.io/sk-app-update/app-release.apk",
   "changelog": [
-  "ÖNEMLİ GÜNCELLEME",
-  "Açılmayan diziler ile ilgili çalışmalar yapıldı.",
+  "İçeriği indirme kararlılığı arttırıldı.",
+  "Puan sistemi eklendi, Artık İçerik izleyerek, yorum yaparak, reklam izleyerek, koleksiyon oluşturarak puan kazanıp puanları puan mağazasından harcayabileceksiniz.",
   "Geri bildirimi yapılan sorunlara yönelik çalışmalar yapıldı.",
   "Geri Bildirimleriniz Bizim İçin Önemlidir!",
   "Herhangi bir sorunu E-Posta ile bildirebilirsiniz! Reklam İzleyerek Bizlere Destek Olabilirsiniz. İYİ SEYİRLER!"
