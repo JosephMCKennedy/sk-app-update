@@ -1,7 +1,7 @@
 {
   "versionCode": 38,
   "versionName": "13.1",
-  "MinVersionName": "13.0",
+  "MinVersionName": "13.1",
   "apkUrl": "https://josephmckennedy.github.io/sk-app-update/app-release.apk",
   "changelog": [
   "İçeriği indirme kararlılığı arttırıldı.",
