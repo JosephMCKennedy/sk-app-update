@@ -1,12 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "13.2",
+  "versionCode": 40,
+  "versionName": "13.3",
   "MinVersionName": "13.2",
   "apkUrl": "https://josephmckennedy.github.io/sk-app-update/app-release.apk",
   "changelog": [
   "ÖNEMLİ GÜNCELLEME",
   "Kaynak kararlılığı, açılmayan içeriklere yönelik çalışmalar yapıldı.",
-  "Kısa dizilerdeki kaynak tabanlı sorunlar giderildi.",
   "Puan sistemindeki kararlılıklar arttırıldı.",
   "Cihaz değiştirildiğinde MAX üyeliğinin görünmemesi üzerine çalışmalar yapıldı.",
   "Geri bildirimi yapılan sorunlara yönelik çalışmalar yapıldı.",
